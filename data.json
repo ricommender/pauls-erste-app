@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:51:48.304572+00:00",
+  "generated_at": "2026-11-28T16:03:17.682064+00:00",
   "items": [
     {
       "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
@@ -14,7 +14,7 @@
       "severity": "critical",
       "kev": false,
       "cve": "CVE-2026-123903",
-      "epss": 0.02446
+      "epss": 0.09228
     },
     {
       "title": "CVE-2026-123890: Broadcom VMware vCenter – VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -71,19 +71,7 @@
       "severity": "critical",
       "kev": false,
       "cve": "CVE-2026-99362",
-      "epss": 0.00755
-    },
-    {
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "source": "BleepingComputer",
-      "published": "2026-11-26T15:23:28+00:00",
-      "category": "Malware",
-      "technologies": [],
-      "severity": "critical",
-      "kev": false,
-      "cve": null
+      "epss": 0.0108
     },
     {
       "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
@@ -250,7 +238,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-136716",
-      "epss": 0.01212
+      "epss": 0.05461
     },
     {
       "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
@@ -263,7 +251,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-133275",
-      "epss": 0.00771
+      "epss": 0.00903
     },
     {
       "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
@@ -300,7 +288,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-132165",
-      "epss": 0.08381
+      "epss": 0.13979
     },
     {
       "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
@@ -361,7 +349,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-134624",
-      "epss": 0.01793
+      "epss": 0.0186
     },
     {
       "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
@@ -399,7 +387,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-84869",
-      "epss": 0.00924
+      "epss": 0.01317
     },
     {
       "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
@@ -462,6 +450,20 @@
       "kev": false,
       "cve": "CVE-2026-23871",
       "epss": 0.0048
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "published": "2026-11-28T15:32:49+00:00",
+      "category": "Malware",
+      "technologies": [
+        "Windows"
+      ],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
     },
     {
       "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
@@ -530,6 +532,18 @@
       "technologies": [
         "Azure"
       ],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "The Hacker News",
+      "published": "2026-11-28T08:08:11+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
@@ -823,19 +837,6 @@
       "severity": "low",
       "kev": false,
       "cve": null
-    },
-    {
-      "title": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
-      "summary": "A flaw in KVM, the hypervisor built into the Linux kernel, let researchers read about 127 GB of a cloud server's memory from inside a virtual machine of their own on DigitalOcean. On a shared server, that memory can include other customers' virtual machines. The flaw, tracked as CVE-2026-99312, affects only hosts with AMD processors and nested virtualization enabled. Fixed kernels shipped",
-      "url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-      "source": "The Hacker News",
-      "published": "2026-11-20T12:20:00+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": "CVE-2026-99312",
-      "epss": 0.00313
     }
   ],
   "sources": [
