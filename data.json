@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:29:47.999562+00:00",
+  "generated_at": "2026-11-29T16:05:48.706894+00:00",
   "items": [
     {
       "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
@@ -71,7 +71,7 @@
       "severity": "critical",
       "kev": false,
       "cve": "CVE-2026-99362",
-      "epss": 0.0108
+      "epss": 0.01114
     },
     {
       "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
@@ -85,6 +85,20 @@
       "kev": false,
       "cve": "CVE-2026-131914",
       "epss": 0.04238
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "BleepingComputer",
+      "published": "2026-11-29T14:20:29+00:00",
+      "category": "Breaches",
+      "technologies": [
+        "Microsoft 365"
+      ],
+      "severity": "high",
+      "kev": false,
+      "cve": null
     },
     {
       "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
@@ -142,6 +156,18 @@
       "kev": false,
       "cve": "CVE-2026-129448",
       "epss": 0.24159
+    },
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "source": "BleepingComputer",
+      "published": "2026-11-29T15:16:42+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
     },
     {
       "title": "College Board confirms data breach after unauthorized password changes",
@@ -755,35 +781,11 @@
       "cve": null
     },
     {
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "source": "BleepingComputer",
-      "published": "2026-11-26T21:06:22+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
       "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
       "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
       "source": "The Hacker News",
       "published": "2026-11-26T19:39:57+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "source": "BleepingComputer",
-      "published": "2026-11-26T17:58:42+00:00",
       "category": "News",
       "technologies": [],
       "severity": "low",
