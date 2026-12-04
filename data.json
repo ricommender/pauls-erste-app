@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-04T15:44:47.788764+00:00",
+  "generated_at": "2026-12-04T22:31:14.849022+00:00",
   "items": [
+    {
+      "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) – Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirem",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": "2026-12-04T12:00:00+00:00",
+      "category": "Schwachstellen",
+      "technologies": [
+        "Azure"
+      ],
+      "severity": "critical",
+      "kev": true,
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "epss": 0.01499
+    },
     {
       "title": "CVE-2026-123890: Broadcom VMware vCenter – VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "summary": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system. Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see U",
@@ -32,6 +48,19 @@
       "cve": "CVE-2026-41709",
       "vendor": "Broadcom",
       "epss": 0.00901
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T19:18:19+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
+      "severity": "critical",
+      "kev": false,
+      "cve": "CVE-2026-136858",
+      "epss": 0.01352
     },
     {
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
@@ -231,19 +260,6 @@
       "cve": null
     },
     {
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T06:44:42+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": "CVE-2026-136858",
-      "epss": 0.01352
-    },
-    {
       "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
       "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
       "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
@@ -406,11 +422,11 @@
       "epss": 0.00368
     },
     {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T17:04:49+00:00",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T21:56:42+00:00",
       "category": "Malware",
       "technologies": [
         "Windows"
@@ -420,29 +436,14 @@
       "cve": null
     },
     {
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T14:14:17+00:00",
-      "category": "Angriffswege",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "source": "The Hacker News",
+      "published": "2026-12-03T17:04:49+00:00",
+      "category": "Malware",
       "technologies": [
-        "Windows",
-        "Azure"
-      ],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T13:30:00+00:00",
-      "category": "Breaches",
-      "technologies": [
-        "Microsoft 365"
+        "Windows"
       ],
       "severity": "medium",
       "kev": false,
@@ -486,6 +487,18 @@
       "technologies": [
         "Windows"
       ],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "The Hacker News",
+      "published": "2026-12-04T16:16:11+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
@@ -569,18 +582,6 @@
       "source": "The Hacker News",
       "published": "2026-12-03T17:24:41+00:00",
       "category": "Malware",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T15:01:11+00:00",
-      "category": "Angriffswege",
       "technologies": [],
       "severity": "medium",
       "kev": false,
@@ -707,18 +708,6 @@
       "cve": null
     },
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "source": "The Hacker News",
-      "published": "2026-11-27T16:36:11+00:00",
-      "category": "Angriffswege",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
       "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
       "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
@@ -728,6 +717,18 @@
       "technologies": [
         "Microsoft 365"
       ],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T18:09:49+00:00",
+      "category": "News",
+      "technologies": [],
       "severity": "low",
       "kev": false,
       "cve": null
