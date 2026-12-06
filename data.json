@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:14:16.314550+00:00",
+  "generated_at": "2026-12-06T17:54:04.726150+00:00",
   "items": [
     {
       "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) – Microsoft Azure API Management Incorrect Authorization Vulnerability",
@@ -68,18 +68,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
       "source": "BleepingComputer",
       "published": "2026-12-04T10:50:25+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "critical",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T07:37:14+00:00",
       "category": "Schwachstellen",
       "technologies": [],
       "severity": "critical",
@@ -465,6 +453,18 @@
       "technologies": [
         "Windows"
       ],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T17:23:14+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
