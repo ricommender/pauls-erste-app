@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T16:13:26.753701+00:00",
-  "local_date": "05.12.2026",
+  "generated_at": "2026-12-06T16:14:17.241107+00:00",
+  "local_date": "06.12.2026",
   "mode": "rules",
   "lookback_days": 7,
-  "new_24h": 11,
-  "critical_24h": 1,
+  "new_24h": 5,
+  "critical_24h": 0,
   "kev_24h": 0,
-  "management": "In den vergangenen 24 Stunden wurden 11 neue Meldungen erfasst (1 kritisch eingestuft, 0 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
+  "management": "In den vergangenen 24 Stunden wurden 5 neue Meldungen erfasst (0 kritisch eingestuft, 0 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
   "technical": "Priorität haben nachweislich ausgenutzte Schwachstellen (CISA KEV), passende Hersteller/Produkte und frische Sicherheitsmeldungen. Betroffene Versionen, Exposure, Patch-Stand und Detection anhand von Primärquellen prüfen.",
   "actions": [
     "Betroffene Assets und Versionen zu CVE-2026-139934 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
@@ -26,7 +26,7 @@
       "cve": "CVE-2026-139934",
       "kev": true,
       "epss": 0.01499,
-      "priority_score": 116,
+      "priority_score": 112,
       "management": "Potenzielle Relevanz für Azure. Eigene Betroffenheit noch nicht geprüft. Laut CISA KEV als ausgenutzt geführt.",
       "technical": "Betroffene Assets und Versionen zu CVE-2026-139934 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
       "source": "CISA KEV"
@@ -42,7 +42,7 @@
       "cve": "CVE-2026-80325",
       "kev": false,
       "epss": 0.00697,
-      "priority_score": 74,
+      "priority_score": 69,
       "management": "Potenzielle Relevanz für Azure. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "The Hacker News"
@@ -56,7 +56,7 @@
       "cve": "CVE-2026-136858",
       "kev": false,
       "epss": 0.01352,
-      "priority_score": 69,
+      "priority_score": 64,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "BleepingComputer"
@@ -70,7 +70,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 67,
+      "priority_score": 62,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "BleepingComputer"
@@ -86,7 +86,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 66,
+      "priority_score": 61,
       "management": "Potenzielle Relevanz für Microsoft 365. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Vertrags-/Lieferantenbezug, eigene Betroffenheit und mögliche Datenabflüsse prüfen; Identitäts- und Audit-Logs auswerten.",
       "source": "The Hacker News"
@@ -102,7 +102,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 56,
+      "priority_score": 52,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden.",
       "source": "BleepingComputer"
@@ -118,7 +118,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 51,
+      "priority_score": 46,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden.",
       "source": "The Hacker News"
