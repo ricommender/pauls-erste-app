@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:38:02.341912+00:00",
+  "generated_at": "2026-12-07T22:54:02.068079+00:00",
   "items": [
     {
       "title": "CVE-2026-145693: Microsoft Exchange Server – Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
@@ -113,6 +113,18 @@
       "technologies": [
         "Microsoft 365"
       ],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T22:15:18+00:00",
+      "category": "Breaches",
+      "technologies": [],
       "severity": "high",
       "kev": false,
       "cve": null
@@ -232,18 +244,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
       "source": "BleepingComputer",
       "published": "2026-12-06T15:13:25+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "published": "2026-12-05T20:33:30+00:00",
       "category": "Breaches",
       "technologies": [],
       "severity": "high",
@@ -434,6 +434,20 @@
       "category": "Breaches",
       "technologies": [],
       "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T22:32:02+00:00",
+      "category": "Malware",
+      "technologies": [
+        "Windows"
+      ],
+      "severity": "medium",
       "kev": false,
       "cve": null
     },
@@ -742,18 +756,6 @@
       "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
       "source": "The Hacker News",
       "published": "2026-12-07T11:39:40+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "source": "BleepingComputer",
-      "published": "2026-12-05T19:29:11+00:00",
       "category": "News",
       "technologies": [],
       "severity": "low",
