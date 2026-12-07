@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:54:04.726150+00:00",
+  "generated_at": "2026-12-07T00:16:03.158727+00:00",
   "items": [
     {
       "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) – Microsoft Azure API Management Incorrect Authorization Vulnerability",
@@ -15,7 +15,7 @@
       "kev": true,
       "cve": "CVE-2026-139934",
       "vendor": "Microsoft",
-      "epss": 0.01499
+      "epss": 0.02827
     },
     {
       "title": "CVE-2026-123890: Broadcom VMware vCenter – VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -60,19 +60,7 @@
       "severity": "critical",
       "kev": false,
       "cve": "CVE-2026-136858",
-      "epss": 0.01352
-    },
-    {
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T10:50:25+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "critical",
-      "kev": false,
-      "cve": null
+      "epss": 0.01662
     },
     {
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
@@ -87,7 +75,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-80325",
-      "epss": 0.00697
+      "epss": 0.03063
     },
     {
       "title": "Patches Take Weeks, Here's What to Do Until Then",
@@ -99,6 +87,42 @@
       "technologies": [
         "Microsoft 365"
       ],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T21:27:55+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T21:01:30+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T18:36:49+00:00",
+      "category": "Breaches",
+      "technologies": [],
       "severity": "high",
       "kev": false,
       "cve": null
@@ -176,18 +200,6 @@
       "cve": null
     },
     {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T08:38:40+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
       "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
       "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
@@ -223,7 +235,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-139281",
-      "epss": 0.01714
+      "epss": 0.01715
     },
     {
       "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
@@ -285,7 +297,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-137285",
-      "epss": 0.00743
+      "epss": 0.00846
     },
     {
       "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
@@ -766,18 +778,6 @@
       "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
       "source": "The Hacker News",
       "published": "2026-12-04T11:36:14+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T09:44:22+00:00",
       "category": "News",
       "technologies": [],
       "severity": "low",
