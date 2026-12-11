@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:52:20.326886+00:00",
+  "generated_at": "2026-12-11T09:17:24.087366+00:00",
   "items": [
     {
       "title": "CVE-2026-105519: Microsoft Windows – Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
@@ -171,19 +171,28 @@
       "cve": null
     },
     {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
       "source": "The Hacker News",
-      "published": "2026-12-05T05:51:09+00:00",
+      "published": "2026-12-11T07:06:30+00:00",
       "category": "Schwachstellen",
-      "technologies": [
-        "Azure"
-      ],
+      "technologies": [],
       "severity": "high",
       "kev": false,
-      "cve": "CVE-2026-80325",
-      "epss": 0.32436
+      "cve": null
+    },
+    {
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer",
+      "published": "2026-12-11T07:04:46+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
     },
     {
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
@@ -259,18 +268,6 @@
       "cve": null
     },
     {
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-10T07:35:31+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
       "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
       "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
@@ -306,18 +303,6 @@
       "kev": false,
       "cve": "CVE-2026-131530",
       "epss": 0.02379
-    },
-    {
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "source": "BleepingComputer",
-      "published": "2026-12-09T23:05:10+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
     },
     {
       "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
@@ -405,6 +390,20 @@
       "cve": null
     },
     {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "source": "The Hacker News",
+      "published": "2026-12-11T06:35:13+00:00",
+      "category": "Angriffswege",
+      "technologies": [
+        "Windows"
+      ],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
       "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
       "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
       "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
@@ -470,6 +469,18 @@
       "technologies": [
         "Windows"
       ],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "source": "The Hacker News",
+      "published": "2026-12-11T07:19:57+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
@@ -645,39 +656,16 @@
       "cve": null
     },
     {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T11:04:59+00:00",
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "source": "BleepingComputer",
+      "published": "2026-12-11T08:23:15+00:00",
       "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": "CVE-2026-58072",
-      "epss": 0.00474
-    },
-    {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "source": "The Hacker News",
-      "published": "2026-12-04T16:16:11+00:00",
-      "category": "Angriffswege",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "source": "The Hacker News",
-      "published": "2026-12-04T12:02:04+00:00",
-      "category": "Angriffswege",
-      "technologies": [],
-      "severity": "medium",
+      "technologies": [
+        "Windows"
+      ],
+      "severity": "low",
       "kev": false,
       "cve": null
     },
@@ -719,6 +707,18 @@
       "technologies": [
         "Microsoft 365"
       ],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "source": "The Hacker News",
+      "published": "2026-12-11T08:13:21+00:00",
+      "category": "News",
+      "technologies": [],
       "severity": "low",
       "kev": false,
       "cve": null
@@ -813,18 +813,6 @@
       "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
       "source": "The Hacker News",
       "published": "2026-12-05T11:17:01+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T05:55:22+00:00",
       "category": "News",
       "technologies": [],
       "severity": "low",
