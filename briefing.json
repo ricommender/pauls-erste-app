@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-10T23:52:21.287258+00:00",
-  "local_date": "11.12.2026",
+  "generated_at": "2026-12-12T00:18:14.948879+00:00",
+  "local_date": "12.12.2026",
   "mode": "rules",
   "lookback_days": 7,
-  "new_24h": 25,
-  "critical_24h": 5,
-  "kev_24h": 1,
-  "management": "In den vergangenen 24 Stunden wurden 25 neue Meldungen erfasst (5 kritisch eingestuft, 1 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
+  "new_24h": 20,
+  "critical_24h": 0,
+  "kev_24h": 0,
+  "management": "In den vergangenen 24 Stunden wurden 20 neue Meldungen erfasst (0 kritisch eingestuft, 0 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
   "technical": "Priorität haben nachweislich ausgenutzte Schwachstellen (CISA KEV), passende Hersteller/Produkte und frische Sicherheitsmeldungen. Betroffene Versionen, Exposure, Patch-Stand und Detection anhand von Primärquellen prüfen.",
   "actions": [
     "Betroffene Assets und Versionen zu CVE-2026-105519 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
     "Betroffene Assets und Versionen zu CVE-2026-145693 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
-    "Betroffene Assets und Versionen zu CVE-2026-139934 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
-    "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren."
+    "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
+    "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen."
   ],
   "highlights": [
     {
@@ -25,8 +25,8 @@
       ],
       "cve": "CVE-2026-105519",
       "kev": true,
-      "epss": null,
-      "priority_score": 120,
+      "epss": 0.09476,
+      "priority_score": 117,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft. Laut CISA KEV als ausgenutzt geführt.",
       "technical": "Betroffene Assets und Versionen zu CVE-2026-105519 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
       "source": "CISA KEV"
@@ -41,26 +41,10 @@
       ],
       "cve": "CVE-2026-145693",
       "kev": true,
-      "epss": 0.03058,
+      "epss": 0.23785,
       "priority_score": 105,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft. Laut CISA KEV als ausgenutzt geführt.",
       "technical": "Betroffene Assets und Versionen zu CVE-2026-145693 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
-      "source": "CISA KEV"
-    },
-    {
-      "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) – Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "published": "2026-12-04T12:00:00+00:00",
-      "severity": "critical",
-      "technologies": [
-        "Azure"
-      ],
-      "cve": "CVE-2026-139934",
-      "kev": true,
-      "epss": 0.09728,
-      "priority_score": 96,
-      "management": "Potenzielle Relevanz für Azure. Eigene Betroffenheit noch nicht geprüft. Laut CISA KEV als ausgenutzt geführt.",
-      "technical": "Betroffene Assets und Versionen zu CVE-2026-139934 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
       "source": "CISA KEV"
     },
     {
@@ -71,25 +55,41 @@
       "technologies": [],
       "cve": "CVE-2026-142748",
       "kev": false,
-      "epss": 0.99064,
-      "priority_score": 85,
+      "epss": 0.9999,
+      "priority_score": 80,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "published": "2026-12-10T20:18:19+00:00",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "published": "2026-12-11T13:37:18+00:00",
+      "severity": "high",
+      "technologies": [
+        "Windows"
+      ],
+      "cve": "CVE-2026-145705",
+      "kev": false,
+      "epss": 0.12928,
+      "priority_score": 77,
+      "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
+      "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "published": "2026-12-10T18:44:25+00:00",
       "severity": "critical",
       "technologies": [],
-      "cve": null,
+      "cve": "CVE-2026-147577",
       "kev": false,
-      "epss": null,
-      "priority_score": 72,
+      "epss": 0.04002,
+      "priority_score": 68,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
-      "source": "BleepingComputer"
+      "source": "The Hacker News"
     },
     {
       "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
@@ -102,25 +102,25 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 68,
+      "priority_score": 63,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
       "source": "The Hacker News"
     },
     {
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "published": "2026-12-10T17:43:18+00:00",
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "published": "2026-12-11T06:35:13+00:00",
       "severity": "medium",
       "technologies": [
-        "Microsoft 365"
+        "Windows"
       ],
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 59,
-      "management": "Potenzielle Relevanz für Microsoft 365. Eigene Betroffenheit noch nicht geprüft.",
-      "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
+      "priority_score": 56,
+      "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
+      "technical": "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
       "source": "The Hacker News"
     }
   ],
