@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:29:41.795175+00:00",
+  "generated_at": "2026-12-13T22:42:18.174989+00:00",
   "items": [
     {
       "title": "CVE-2026-105519: Microsoft Windows – Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
@@ -131,7 +131,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-145705",
-      "epss": 0.12928
+      "epss": 0.73983
     },
     {
       "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
@@ -230,7 +230,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-140097",
-      "epss": 0.04621
+      "epss": 0.04264
     },
     {
       "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
@@ -311,18 +311,6 @@
       "source": "BleepingComputer",
       "published": "2026-12-11T07:04:46+00:00",
       "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "source": "BleepingComputer",
-      "published": "2026-12-10T23:15:51+00:00",
-      "category": "Malware",
       "technologies": [],
       "severity": "high",
       "kev": false,
@@ -615,7 +603,7 @@
       "severity": "medium",
       "kev": false,
       "cve": "CVE-2026-136270",
-      "epss": 0.0018
+      "epss": 0.00238
     },
     {
       "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
@@ -726,6 +714,18 @@
       "technologies": [
         "Microsoft 365"
       ],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "published": "2026-12-13T15:26:13+00:00",
+      "category": "News",
+      "technologies": [],
       "severity": "low",
       "kev": false,
       "cve": null
