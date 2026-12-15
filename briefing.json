@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-13T22:42:19.406099+00:00",
-  "local_date": "13.12.2026",
+  "generated_at": "2026-12-15T03:21:40.852591+00:00",
+  "local_date": "15.12.2026",
   "mode": "rules",
   "lookback_days": 7,
-  "new_24h": 2,
-  "critical_24h": 0,
+  "new_24h": 20,
+  "critical_24h": 3,
   "kev_24h": 0,
-  "management": "In den vergangenen 24 Stunden wurden 2 neue Meldungen erfasst (0 kritisch eingestuft, 0 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
+  "management": "In den vergangenen 24 Stunden wurden 20 neue Meldungen erfasst (3 kritisch eingestuft, 0 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
   "technical": "Priorität haben nachweislich ausgenutzte Schwachstellen (CISA KEV), passende Hersteller/Produkte und frische Sicherheitsmeldungen. Betroffene Versionen, Exposure, Patch-Stand und Detection anhand von Primärquellen prüfen.",
   "actions": [
     "Betroffene Assets und Versionen zu CVE-2026-105519 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
-    "Betroffene Assets und Versionen zu CVE-2026-145693 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
     "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
-    "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen."
+    "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
+    "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden."
   ],
   "highlights": [
     {
@@ -26,25 +26,9 @@
       "cve": "CVE-2026-105519",
       "kev": true,
       "epss": 0.55467,
-      "priority_score": 118,
+      "priority_score": 113,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft. Laut CISA KEV als ausgenutzt geführt.",
       "technical": "Betroffene Assets und Versionen zu CVE-2026-105519 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
-      "source": "CISA KEV"
-    },
-    {
-      "title": "CVE-2026-145693: Microsoft Exchange Server – Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "published": "2026-12-07T12:00:00+00:00",
-      "severity": "critical",
-      "technologies": [
-        "Windows"
-      ],
-      "cve": "CVE-2026-145693",
-      "kev": true,
-      "epss": 0.23785,
-      "priority_score": 99,
-      "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft. Laut CISA KEV als ausgenutzt geführt.",
-      "technical": "Betroffene Assets und Versionen zu CVE-2026-145693 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
       "source": "CISA KEV"
     },
     {
@@ -58,21 +42,35 @@
       "cve": "CVE-2026-145705",
       "kev": false,
       "epss": 0.73983,
-      "priority_score": 83,
+      "priority_score": 77,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "The Hacker News"
     },
     {
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "published": "2026-12-09T06:42:54+00:00",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "published": "2026-12-14T19:32:22+00:00",
       "severity": "critical",
       "technologies": [],
-      "cve": "CVE-2026-142748",
+      "cve": null,
       "kev": false,
-      "epss": 0.9999,
+      "epss": null,
       "priority_score": 71,
+      "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
+      "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "published": "2026-12-14T13:16:33+00:00",
+      "severity": "critical",
+      "technologies": [],
+      "cve": null,
+      "kev": false,
+      "epss": null,
+      "priority_score": 70,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "The Hacker News"
@@ -88,38 +86,40 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 69,
+      "priority_score": 63,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
       "source": "The Hacker News"
     },
     {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "published": "2026-12-10T18:44:25+00:00",
-      "severity": "critical",
-      "technologies": [],
-      "cve": "CVE-2026-147577",
-      "kev": false,
-      "epss": 0.04002,
-      "priority_score": 59,
-      "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
-      "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-      "published": "2026-12-09T07:04:21+00:00",
-      "severity": "high",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "published": "2026-12-14T20:59:49+00:00",
+      "severity": "medium",
       "technologies": [
         "Windows"
       ],
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 54,
+      "priority_score": 59,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
+      "technical": "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden.",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "published": "2026-12-14T17:01:55+00:00",
+      "severity": "medium",
+      "technologies": [
+        "Microsoft 365"
+      ],
+      "cve": null,
+      "kev": false,
+      "epss": null,
+      "priority_score": 58,
+      "management": "Potenzielle Relevanz für Microsoft 365. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
       "source": "The Hacker News"
     }
