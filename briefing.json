@@ -1,20 +1,36 @@
 {
-  "generated_at": "2026-12-15T03:21:40.852591+00:00",
-  "local_date": "15.12.2026",
+  "generated_at": "2026-12-16T02:51:49.372844+00:00",
+  "local_date": "16.12.2026",
   "mode": "rules",
   "lookback_days": 7,
-  "new_24h": 20,
-  "critical_24h": 3,
-  "kev_24h": 0,
-  "management": "In den vergangenen 24 Stunden wurden 20 neue Meldungen erfasst (3 kritisch eingestuft, 0 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
+  "new_24h": 18,
+  "critical_24h": 1,
+  "kev_24h": 1,
+  "management": "In den vergangenen 24 Stunden wurden 18 neue Meldungen erfasst (1 kritisch eingestuft, 1 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
   "technical": "Priorität haben nachweislich ausgenutzte Schwachstellen (CISA KEV), passende Hersteller/Produkte und frische Sicherheitsmeldungen. Betroffene Versionen, Exposure, Patch-Stand und Detection anhand von Primärquellen prüfen.",
   "actions": [
+    "Betroffene Assets und Versionen zu CVE-2026-123903 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
     "Betroffene Assets und Versionen zu CVE-2026-105519 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
-    "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
-    "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
-    "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden."
+    "Vertrags-/Lieferantenbezug, eigene Betroffenheit und mögliche Datenabflüsse prüfen; Identitäts- und Audit-Logs auswerten.",
+    "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren."
   ],
   "highlights": [
+    {
+      "title": "CVE-2026-123903: Broadcom VMware vCenter Server – Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-15T12:00:00+00:00",
+      "severity": "critical",
+      "technologies": [
+        "VMware"
+      ],
+      "cve": "CVE-2026-123903",
+      "kev": true,
+      "epss": 0.20709,
+      "priority_score": 124,
+      "management": "Potenzielle Relevanz für VMware. Eigene Betroffenheit noch nicht geprüft. Laut CISA KEV als ausgenutzt geführt.",
+      "technical": "Betroffene Assets und Versionen zu CVE-2026-123903 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
+      "source": "CISA KEV"
+    },
     {
       "title": "CVE-2026-105519: Microsoft Windows – Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -25,11 +41,25 @@
       ],
       "cve": "CVE-2026-105519",
       "kev": true,
-      "epss": 0.55467,
-      "priority_score": 113,
+      "epss": 0.87938,
+      "priority_score": 115,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft. Laut CISA KEV als ausgenutzt geführt.",
       "technical": "Betroffene Assets und Versionen zu CVE-2026-105519 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
       "source": "CISA KEV"
+    },
+    {
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "published": "2026-12-15T09:27:30+00:00",
+      "severity": "high",
+      "technologies": [],
+      "cve": "CVE-2026-142748",
+      "kev": false,
+      "epss": 0.99992,
+      "priority_score": 74,
+      "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
+      "technical": "Vertrags-/Lieferantenbezug, eigene Betroffenheit und mögliche Datenabflüsse prüfen; Identitäts- und Audit-Logs auswerten.",
+      "source": "The Hacker News"
     },
     {
       "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
@@ -41,8 +71,8 @@
       ],
       "cve": "CVE-2026-145705",
       "kev": false,
-      "epss": 0.73983,
-      "priority_score": 77,
+      "epss": 0.72903,
+      "priority_score": 72,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "The Hacker News"
@@ -56,24 +86,26 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 71,
+      "priority_score": 67,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "BleepingComputer"
     },
     {
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "published": "2026-12-14T13:16:33+00:00",
-      "severity": "critical",
-      "technologies": [],
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "published": "2026-12-15T16:18:25+00:00",
+      "severity": "medium",
+      "technologies": [
+        "Microsoft 365"
+      ],
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 70,
-      "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
-      "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
-      "source": "The Hacker News"
+      "priority_score": 58,
+      "management": "Potenzielle Relevanz für Microsoft 365. Eigene Betroffenheit noch nicht geprüft.",
+      "technical": "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
+      "source": "BleepingComputer"
     },
     {
       "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
@@ -86,40 +118,8 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 63,
-      "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
-      "technical": "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "published": "2026-12-14T20:59:49+00:00",
-      "severity": "medium",
-      "technologies": [
-        "Windows"
-      ],
-      "cve": null,
-      "kev": false,
-      "epss": null,
-      "priority_score": 59,
-      "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
-      "technical": "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden.",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "published": "2026-12-14T17:01:55+00:00",
-      "severity": "medium",
-      "technologies": [
-        "Microsoft 365"
-      ],
-      "cve": null,
-      "kev": false,
-      "epss": null,
       "priority_score": 58,
-      "management": "Potenzielle Relevanz für Microsoft 365. Eigene Betroffenheit noch nicht geprüft.",
+      "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
       "source": "The Hacker News"
     }
