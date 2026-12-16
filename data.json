@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:45:06.617039+00:00",
+  "generated_at": "2026-12-16T17:50:47.406734+00:00",
   "items": [
     {
       "title": "CVE-2026-123903: Broadcom VMware vCenter Server – Broadcom VMware vCenter Server Improper Authentication Vulnerability",
@@ -15,7 +15,7 @@
       "kev": true,
       "cve": "CVE-2026-123903",
       "vendor": "Broadcom",
-      "epss": 0.20709
+      "epss": 0.8524
     },
     {
       "title": "CVE-2026-105519: Microsoft Windows – Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
@@ -31,7 +31,7 @@
       "kev": true,
       "cve": "CVE-2026-105519",
       "vendor": "Microsoft",
-      "epss": 0.87938
+      "epss": 0.95761
     },
     {
       "title": "CVE-2026-145693: Microsoft Exchange Server – Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
@@ -47,7 +47,7 @@
       "kev": true,
       "cve": "CVE-2026-145693",
       "vendor": "Microsoft",
-      "epss": 0.23785
+      "epss": 0.30282
     },
     {
       "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) – Microsoft Azure API Management Incorrect Authorization Vulnerability",
@@ -119,17 +119,32 @@
       "epss": 0.04002
     },
     {
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
-      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-      "source": "The Hacker News",
-      "published": "2026-12-10T06:25:53+00:00",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-16T15:28:51+00:00",
       "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "critical",
+      "technologies": [
+        "VMware"
+      ],
+      "severity": "high",
       "kev": false,
-      "cve": "CVE-2026-144435",
-      "epss": 0.05105
+      "cve": null
+    },
+    {
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "source": "BleepingComputer",
+      "published": "2026-12-16T15:00:10+00:00",
+      "category": "Schwachstellen",
+      "technologies": [
+        "Microsoft 365"
+      ],
+      "severity": "high",
+      "kev": false,
+      "cve": null
     },
     {
       "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
@@ -172,7 +187,19 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-145705",
-      "epss": 0.72903
+      "epss": 0.76908
+    },
+    {
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "source": "The Hacker News",
+      "published": "2026-12-16T16:56:17+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
     },
     {
       "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
@@ -185,7 +212,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-151084",
-      "epss": 0.0042
+      "epss": 0.0051
     },
     {
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
@@ -234,7 +261,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-141110",
-      "epss": 0.00781
+      "epss": 0.00938
     },
     {
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
@@ -259,19 +286,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-142748",
-      "epss": 0.99992
-    },
-    {
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "source": "BleepingComputer",
-      "published": "2026-12-15T07:29:12+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
+      "epss": 0.99986
     },
     {
       "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
@@ -296,7 +311,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-140097",
-      "epss": 0.04779
+      "epss": 0.56382
     },
     {
       "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
@@ -357,7 +372,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-0342",
-      "epss": 0.01611
+      "epss": 0.04324
     },
     {
       "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
@@ -372,26 +387,16 @@
       "cve": null
     },
     {
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
-      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "source": "The Hacker News",
-      "published": "2026-12-10T07:27:01+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
-      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "source": "The Hacker News",
-      "published": "2026-12-10T06:41:22+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "source": "BleepingComputer",
+      "published": "2026-12-16T16:46:07+00:00",
+      "category": "Angriffswege",
+      "technologies": [
+        "Windows"
+      ],
+      "severity": "medium",
       "kev": false,
       "cve": null
     },
@@ -418,20 +423,6 @@
       "category": "Malware",
       "technologies": [
         "Microsoft 365"
-      ],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-      "source": "BleepingComputer",
-      "published": "2026-12-15T08:47:51+00:00",
-      "category": "Schwachstellen",
-      "technologies": [
-        "Windows"
       ],
       "severity": "medium",
       "kev": false,
@@ -508,29 +499,61 @@
       "cve": null
     },
     {
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
-      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
       "source": "The Hacker News",
-      "published": "2026-12-10T11:19:29+00:00",
-      "category": "Angriffswege",
-      "technologies": [
-        "Windows"
-      ],
+      "published": "2026-12-16T17:00:55+00:00",
+      "category": "Malware",
+      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
     },
     {
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
-      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
       "source": "The Hacker News",
-      "published": "2026-12-10T10:45:54+00:00",
+      "published": "2026-12-16T15:16:11+00:00",
+      "category": "Malware",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "source": "BleepingComputer",
+      "published": "2026-12-16T13:01:09+00:00",
       "category": "Angriffswege",
-      "technologies": [
-        "Windows"
-      ],
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "source": "The Hacker News",
+      "published": "2026-12-16T12:54:08+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Rebuild the planet",
+      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "source": "The Hacker News",
+      "published": "2026-12-16T11:46:04+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
@@ -603,18 +626,6 @@
       "source": "The Hacker News",
       "published": "2026-12-15T16:22:43+00:00",
       "category": "Breaches",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "source": "BleepingComputer",
-      "published": "2026-12-14T21:56:54+00:00",
-      "category": "Angriffswege",
       "technologies": [],
       "severity": "medium",
       "kev": false,
