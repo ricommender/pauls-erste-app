@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:03:17.149713+00:00",
+  "generated_at": "2026-12-17T17:55:49.859503+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -15,7 +15,7 @@
       "kev": true,
       "cve": "CVE-2026-145705",
       "vendor": "Microsoft",
-      "epss": 0.76908
+      "epss": 0.74583
     },
     {
       "title": "CVE-2026-123903: Broadcom VMware vCenter Server – Broadcom VMware vCenter Server Improper Authentication Vulnerability",
@@ -31,7 +31,7 @@
       "kev": true,
       "cve": "CVE-2026-123903",
       "vendor": "Broadcom",
-      "epss": 0.8524
+      "epss": 0.85561
     },
     {
       "title": "CVE-2026-105519: Microsoft Windows – Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
@@ -47,7 +47,7 @@
       "kev": true,
       "cve": "CVE-2026-105519",
       "vendor": "Microsoft",
-      "epss": 0.95761
+      "epss": 0.98573
     },
     {
       "title": "CVE-2026-145693: Microsoft Exchange Server – Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
@@ -131,7 +131,8 @@
       "technologies": [],
       "severity": "critical",
       "kev": false,
-      "cve": "CVE-2026-131524"
+      "cve": "CVE-2026-131524",
+      "epss": 0.09441
     },
     {
       "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
@@ -172,34 +173,6 @@
       "cve": null
     },
     {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-16T15:28:51+00:00",
-      "category": "Schwachstellen",
-      "technologies": [
-        "VMware"
-      ],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "source": "BleepingComputer",
-      "published": "2026-12-16T15:00:10+00:00",
-      "category": "Schwachstellen",
-      "technologies": [
-        "Microsoft 365"
-      ],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
       "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
@@ -209,6 +182,42 @@
       "technologies": [
         "Windows"
       ],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T16:38:25+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T15:01:11+00:00",
+      "category": "Malware",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T14:55:00+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
       "severity": "high",
       "kev": false,
       "cve": null
@@ -239,7 +248,7 @@
     },
     {
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
       "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
       "source": "The Hacker News",
       "published": "2026-12-17T08:47:35+00:00",
@@ -284,7 +293,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-142383",
-      "epss": 0.02469
+      "epss": 0.04795
     },
     {
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -335,18 +344,6 @@
       "cve": null
     },
     {
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "source": "BleepingComputer",
-      "published": "2026-12-16T18:15:05+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
       "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
       "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
@@ -369,7 +366,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-151084",
-      "epss": 0.0051
+      "epss": 0.01194
     },
     {
       "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
@@ -382,7 +379,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-141110",
-      "epss": 0.00938
+      "epss": 0.00979
     },
     {
       "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
@@ -395,7 +392,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-142748",
-      "epss": 0.99986
+      "epss": 0.99797
     },
     {
       "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
@@ -420,7 +417,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-140097",
-      "epss": 0.56382
+      "epss": 0.59478
     },
     {
       "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
@@ -431,44 +428,6 @@
       "category": "Breaches",
       "technologies": [],
       "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News",
-      "published": "2026-12-11T12:00:03+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "source": "The Hacker News",
-      "published": "2026-12-11T09:19:37+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "source": "BleepingComputer",
-      "published": "2026-12-16T16:46:07+00:00",
-      "category": "Angriffswege",
-      "technologies": [
-        "Windows"
-      ],
-      "severity": "medium",
       "kev": false,
       "cve": null
     },
@@ -529,6 +488,66 @@
       "cve": null
     },
     {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T17:32:37+00:00",
+      "category": "Malware",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T14:49:19+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T14:27:54+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T14:24:20+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T13:51:19+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
       "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
       "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
@@ -574,7 +593,8 @@
       "technologies": [],
       "severity": "medium",
       "kev": false,
-      "cve": "CVE-2026-145930"
+      "cve": "CVE-2026-145930",
+      "epss": 0.00887
     },
     {
       "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
@@ -595,18 +615,6 @@
       "source": "The Hacker News",
       "published": "2026-12-16T15:16:11+00:00",
       "category": "Malware",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "source": "BleepingComputer",
-      "published": "2026-12-16T13:01:09+00:00",
-      "category": "Angriffswege",
       "technologies": [],
       "severity": "medium",
       "kev": false,
@@ -647,7 +655,7 @@
       "severity": "medium",
       "kev": false,
       "cve": "CVE-2026-120017",
-      "epss": 0.0044
+      "epss": 0.00968
     },
     {
       "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
@@ -734,18 +742,6 @@
       "cve": null
     },
     {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "source": "The Hacker News",
-      "published": "2026-12-11T12:40:00+00:00",
-      "category": "Angriffswege",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
       "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
@@ -755,6 +751,18 @@
       "technologies": [
         "Windows"
       ],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T15:29:51+00:00",
+      "category": "News",
+      "technologies": [],
       "severity": "low",
       "kev": false,
       "cve": null
