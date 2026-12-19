@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:00:00.791160+00:00",
+  "generated_at": "2026-12-19T15:02:39.282657+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -15,7 +15,7 @@
       "kev": true,
       "cve": "CVE-2026-145705",
       "vendor": "Microsoft",
-      "epss": 0.79043
+      "epss": 0.80786
     },
     {
       "title": "CVE-2026-123903: Broadcom VMware vCenter Server – Broadcom VMware vCenter Server Improper Authentication Vulnerability",
@@ -108,7 +108,7 @@
       "severity": "critical",
       "kev": false,
       "cve": "CVE-2026-152654",
-      "epss": 0.00361
+      "epss": 0.00899
     },
     {
       "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
@@ -148,7 +148,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-149556",
-      "epss": 0.00192
+      "epss": 0.00476
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -196,7 +196,8 @@
       "technologies": [],
       "severity": "high",
       "kev": false,
-      "cve": "CVE-2026-146888"
+      "cve": "CVE-2026-146888",
+      "epss": 0.03068
     },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -269,7 +270,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-133146",
-      "epss": 0.0085
+      "epss": 0.02388
     },
     {
       "title": "1Password links November security breach to fake job interview",
@@ -294,7 +295,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-138442",
-      "epss": 0.00624
+      "epss": 0.01582
     },
     {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -439,7 +440,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-142383",
-      "epss": 0.58129
+      "epss": 0.75921
     },
     {
       "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
@@ -490,7 +491,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-142748",
-      "epss": 0.99808
+      "epss": 0.9984
     },
     {
       "title": "How to Prove Your AI Guardrails Stop Real Attacks",
@@ -663,7 +664,7 @@
       "severity": "medium",
       "kev": false,
       "cve": "CVE-2026-145930",
-      "epss": 0.00592
+      "epss": 0.00608
     },
     {
       "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
@@ -724,7 +725,7 @@
       "severity": "medium",
       "kev": false,
       "cve": "CVE-2026-120017",
-      "epss": 0.0108
+      "epss": 0.01303
     },
     {
       "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
