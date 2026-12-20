@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:07:08.030724+00:00",
+  "generated_at": "2026-12-20T19:20:38.539225+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -108,7 +108,7 @@
       "severity": "critical",
       "kev": false,
       "cve": "CVE-2026-152654",
-      "epss": 0.00899
+      "epss": 0.01925
     },
     {
       "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
@@ -149,6 +149,18 @@
       "kev": false,
       "cve": "CVE-2026-149556",
       "epss": 0.00476
+    },
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "published": "2026-12-20T15:26:44+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
     },
     {
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
@@ -282,7 +294,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-133146",
-      "epss": 0.02388
+      "epss": 0.02714
     },
     {
       "title": "1Password links November security breach to fake job interview",
@@ -351,18 +363,6 @@
       "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
       "source": "The Hacker News",
       "published": "2026-12-17T18:55:47+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "source": "BleepingComputer",
-      "published": "2026-12-17T16:38:25+00:00",
       "category": "Schwachstellen",
       "technologies": [],
       "severity": "high",
