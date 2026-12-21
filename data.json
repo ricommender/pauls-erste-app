@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:24:19.943159+00:00",
+  "generated_at": "2026-12-21T10:38:58.635107+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -149,6 +149,18 @@
       "kev": false,
       "cve": "CVE-2026-149556",
       "epss": 0.00476
+    },
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T03:53:54+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
     },
     {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -594,18 +606,6 @@
       "cve": null
     },
     {
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "source": "BleepingComputer",
-      "published": "2026-12-17T17:32:37+00:00",
-      "category": "Malware",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
       "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
       "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
@@ -790,6 +790,18 @@
       "cve": null
     },
     {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T07:27:23+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
       "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
       "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
       "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
@@ -867,18 +879,6 @@
       "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
       "source": "The Hacker News",
       "published": "2026-12-15T11:00:00+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
-      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "source": "The Hacker News",
-      "published": "2026-12-15T08:46:42+00:00",
       "category": "News",
       "technologies": [],
       "severity": "low",
