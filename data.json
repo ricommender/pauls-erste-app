@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:38:58.635107+00:00",
+  "generated_at": "2026-12-21T16:43:47.454078+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -31,7 +31,7 @@
       "kev": true,
       "cve": "CVE-2026-123903",
       "vendor": "Broadcom",
-      "epss": 0.85561
+      "epss": 0.86046
     },
     {
       "title": "CVE-2026-105519: Microsoft Windows – Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
@@ -108,7 +108,7 @@
       "severity": "critical",
       "kev": false,
       "cve": "CVE-2026-152654",
-      "epss": 0.01925
+      "epss": 0.01991
     },
     {
       "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
@@ -136,6 +136,34 @@
       "epss": 0.09849
     },
     {
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T15:10:41+00:00",
+      "category": "Malware",
+      "technologies": [
+        "Microsoft 365"
+      ],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T12:29:54+00:00",
+      "category": "Malware",
+      "technologies": [
+        "Windows"
+      ],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
       "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:",
       "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
@@ -149,6 +177,54 @@
       "kev": false,
       "cve": "CVE-2026-149556",
       "epss": 0.00476
+    },
+    {
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T15:26:55+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T12:56:24+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T12:21:36+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T11:38:02+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
     },
     {
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
@@ -233,7 +309,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-146888",
-      "epss": 0.03068
+      "epss": 0.0408
     },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -272,30 +348,6 @@
       "cve": null
     },
     {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T10:20:40+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T09:16:32+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
       "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
@@ -307,18 +359,6 @@
       "kev": false,
       "cve": "CVE-2026-133146",
       "epss": 0.02714
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T08:13:51+00:00",
-      "category": "Malware",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
     },
     {
       "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -334,36 +374,12 @@
       "epss": 0.01582
     },
     {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "source": "BleepingComputer",
-      "published": "2026-12-17T20:19:23+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
       "source": "The Hacker News",
       "published": "2026-12-17T19:48:21+00:00",
       "category": "Angriffswege",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "source": "BleepingComputer",
-      "published": "2026-12-17T19:24:00+00:00",
-      "category": "Breaches",
       "technologies": [],
       "severity": "high",
       "kev": false,
@@ -480,32 +496,6 @@
       "epss": 0.01194
     },
     {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "source": "The Hacker News",
-      "published": "2026-12-15T12:35:00+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": "CVE-2026-141110",
-      "epss": 0.00979
-    },
-    {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "source": "The Hacker News",
-      "published": "2026-12-15T09:27:30+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": "CVE-2026-142748",
-      "epss": 0.9984
-    },
-    {
       "title": "How to Prove Your AI Guardrails Stop Real Attacks",
       "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
       "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
@@ -520,15 +510,37 @@
       "cve": null
     },
     {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T16:01:21+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
       "source": "The Hacker News",
-      "published": "2026-12-15T12:40:00+00:00",
+      "published": "2026-12-21T11:30:25+00:00",
       "category": "Malware",
-      "technologies": [
-        "Microsoft 365"
-      ],
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T11:30:00+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
@@ -790,6 +802,18 @@
       "cve": null
     },
     {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T15:01:11+00:00",
+      "category": "Malware",
+      "technologies": [],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
       "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
       "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
       "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
@@ -855,30 +879,6 @@
       "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
       "source": "The Hacker News",
       "published": "2026-12-15T16:10:25+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "source": "The Hacker News",
-      "published": "2026-12-15T14:27:17+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "source": "The Hacker News",
-      "published": "2026-12-15T11:00:00+00:00",
       "category": "News",
       "technologies": [],
       "severity": "low",
