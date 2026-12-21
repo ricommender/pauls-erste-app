@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:43:47.454078+00:00",
+  "generated_at": "2026-12-21T21:04:38.645323+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -179,9 +179,9 @@
       "epss": 0.00476
     },
     {
-      "title": "Coinbase data breach exposes customer KYC verification information",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
       "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
       "source": "BleepingComputer",
       "published": "2026-12-21T15:26:55+00:00",
       "category": "Breaches",
@@ -318,18 +318,6 @@
       "source": "The Hacker News",
       "published": "2026-12-18T12:02:23+00:00",
       "category": "News",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T11:24:48+00:00",
-      "category": "Schwachstellen",
       "technologies": [],
       "severity": "high",
       "kev": false,
@@ -496,6 +484,20 @@
       "epss": 0.01194
     },
     {
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T18:53:31+00:00",
+      "category": "Angriffswege",
+      "technologies": [
+        "Microsoft 365"
+      ],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
       "title": "How to Prove Your AI Guardrails Stop Real Attacks",
       "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
       "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
@@ -505,6 +507,42 @@
       "technologies": [
         "Microsoft 365"
       ],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T19:02:59+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T18:09:44+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T17:56:57+00:00",
+      "category": "Malware",
+      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
@@ -764,30 +802,6 @@
       "cve": null
     },
     {
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
-      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "source": "The Hacker News",
-      "published": "2026-12-16T06:26:32+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "source": "The Hacker News",
-      "published": "2026-12-15T16:22:43+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
       "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
       "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
@@ -797,6 +811,30 @@
       "technologies": [
         "Windows"
       ],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T21:02:55+00:00",
+      "category": "News",
+      "technologies": [],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T18:33:29+00:00",
+      "category": "Breaches",
+      "technologies": [],
       "severity": "low",
       "kev": false,
       "cve": null
@@ -850,35 +888,11 @@
       "cve": null
     },
     {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T15:00:10+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
       "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
       "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
       "source": "The Hacker News",
       "published": "2026-12-17T11:30:39+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "source": "The Hacker News",
-      "published": "2026-12-15T16:10:25+00:00",
       "category": "News",
       "technologies": [],
       "severity": "low",
