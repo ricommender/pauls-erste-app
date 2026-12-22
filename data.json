@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:40:59.162760+00:00",
+  "generated_at": "2026-12-22T10:16:57.424263+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -150,7 +150,7 @@
       "cve": null
     },
     {
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
       "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
       "source": "The Hacker News",
@@ -177,6 +177,54 @@
       "kev": false,
       "cve": "CVE-2026-149556",
       "epss": 0.00476
+    },
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T10:05:05+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T09:01:11+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T08:51:20+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T02:39:40+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": "CVE-2026-145459"
     },
     {
       "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -483,19 +531,6 @@
       "cve": null
     },
     {
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "source": "The Hacker News",
-      "published": "2026-12-16T11:24:34+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": "CVE-2026-151084",
-      "epss": 0.01194
-    },
-    {
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
       "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
@@ -602,18 +637,6 @@
       "source": "BleepingComputer",
       "published": "2026-12-19T15:26:32+00:00",
       "category": "Malware",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T20:12:09+00:00",
-      "category": "Breaches",
       "technologies": [],
       "severity": "medium",
       "kev": false,
@@ -753,51 +776,30 @@
       "cve": null
     },
     {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
       "source": "The Hacker News",
-      "published": "2026-12-16T12:54:08+00:00",
-      "category": "Angriffswege",
-      "technologies": [],
-      "severity": "medium",
+      "published": "2026-12-22T02:28:11+00:00",
+      "category": "News",
+      "technologies": [
+        "Azure"
+      ],
+      "severity": "low",
       "kev": false,
       "cve": null
     },
     {
-      "title": "Rebuild the planet",
-      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
-      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
       "source": "The Hacker News",
-      "published": "2026-12-16T11:46:04+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "source": "The Hacker News",
-      "published": "2026-12-16T10:24:02+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "medium",
-      "kev": false,
-      "cve": "CVE-2026-120017",
-      "epss": 0.01303
-    },
-    {
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
-      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "source": "The Hacker News",
-      "published": "2026-12-16T07:14:09+00:00",
-      "category": "Angriffswege",
-      "technologies": [],
-      "severity": "medium",
+      "published": "2026-12-22T02:26:28+00:00",
+      "category": "News",
+      "technologies": [
+        "Microsoft 365"
+      ],
+      "severity": "low",
       "kev": false,
       "cve": null
     },
@@ -811,6 +813,18 @@
       "technologies": [
         "Windows"
       ],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T07:33:08+00:00",
+      "category": "News",
+      "technologies": [],
       "severity": "low",
       "kev": false,
       "cve": null
@@ -869,18 +883,6 @@
       "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
       "source": "The Hacker News",
       "published": "2026-12-19T06:57:04+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "source": "BleepingComputer",
-      "published": "2026-12-18T21:11:31+00:00",
       "category": "News",
       "technologies": [],
       "severity": "low",
