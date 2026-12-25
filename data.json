@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:45:18.028085+00:00",
+  "generated_at": "2026-12-25T01:21:07.226346+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -31,7 +31,7 @@
       "kev": true,
       "cve": "CVE-2026-123903",
       "vendor": "Broadcom",
-      "epss": 0.86046
+      "epss": 0.83586
     },
     {
       "title": "CVE-2026-105519: Microsoft Windows – Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
@@ -136,20 +136,6 @@
       "cve": null
     },
     {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "source": "BleepingComputer",
-      "published": "2026-12-22T21:25:12+00:00",
-      "category": "Breaches",
-      "technologies": [
-        "Azure"
-      ],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
       "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
       "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
       "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
@@ -173,6 +159,30 @@
       "technologies": [
         "Windows"
       ],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "published": "2026-12-24T20:35:45+00:00",
+      "category": "Breaches",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
+      "published": "2026-12-24T16:02:30+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
       "severity": "high",
       "kev": false,
       "cve": null
@@ -237,7 +247,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-156441",
-      "epss": 0.00817
+      "epss": 0.01404
     },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -286,7 +296,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-155101",
-      "epss": 0.00496
+      "epss": 0.00526
     },
     {
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -573,18 +583,6 @@
       "technologies": [
         "Microsoft 365"
       ],
-      "severity": "medium",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "source": "The Hacker News",
-      "published": "2026-12-24T16:02:30+00:00",
-      "category": "Angriffswege",
-      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
