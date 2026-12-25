@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:36:57.814785+00:00",
+  "generated_at": "2026-12-25T14:36:21.301369+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -174,7 +174,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-114015",
-      "epss": 0.00885
+      "epss": 0.01132
     },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -247,7 +247,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-107101",
-      "epss": 0.00699
+      "epss": 0.00808
     },
     {
       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
@@ -260,7 +260,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-156441",
-      "epss": 0.01404
+      "epss": 0.01624
     },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -309,7 +309,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-155101",
-      "epss": 0.00526
+      "epss": 0.08832
     },
     {
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -442,7 +442,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-145459",
-      "epss": 0.00574
+      "epss": 0.01835
     },
     {
       "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
@@ -492,18 +492,6 @@
       "kev": false,
       "cve": "CVE-2026-146888",
       "epss": 0.03843
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "source": "The Hacker News",
-      "published": "2026-12-18T12:02:23+00:00",
-      "category": "News",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
     },
     {
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -557,6 +545,18 @@
       "technologies": [
         "Microsoft 365"
       ],
+      "severity": "medium",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "published": "2026-12-25T09:15:38+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
       "severity": "medium",
       "kev": false,
       "cve": null
@@ -736,15 +736,13 @@
       "cve": null
     },
     {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
       "source": "The Hacker News",
-      "published": "2026-12-18T11:37:38+00:00",
+      "published": "2026-12-25T10:01:01+00:00",
       "category": "News",
-      "technologies": [
-        "Windows"
-      ],
+      "technologies": [],
       "severity": "low",
       "kev": false,
       "cve": null
