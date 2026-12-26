@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T14:36:21.928189+00:00",
-  "local_date": "25.12.2026",
+  "generated_at": "2026-12-26T14:00:18.344998+00:00",
+  "local_date": "26.12.2026",
   "mode": "rules",
   "lookback_days": 7,
   "new_24h": 7,
@@ -24,7 +24,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 70,
+      "priority_score": 65,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "The Hacker News"
@@ -38,7 +38,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 64,
+      "priority_score": 59,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "The Hacker News"
@@ -52,7 +52,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 62,
+      "priority_score": 58,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "BleepingComputer"
@@ -68,7 +68,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 57,
+      "priority_score": 52,
       "management": "Potenzielle Relevanz für Microsoft 365. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden.",
       "source": "The Hacker News"
@@ -84,7 +84,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 56,
+      "priority_score": 52,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden.",
       "source": "The Hacker News"
@@ -100,7 +100,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 54,
+      "priority_score": 50,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "BleepingComputer"
@@ -116,7 +116,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 51,
+      "priority_score": 46,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden.",
       "source": "The Hacker News"
