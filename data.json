@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:00:17.496190+00:00",
+  "generated_at": "2026-12-26T17:40:51.463127+00:00",
   "items": [
     {
       "title": "CVE-2026-145705: Microsoft Windows – Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -31,7 +31,7 @@
       "kev": true,
       "cve": "CVE-2026-123903",
       "vendor": "Broadcom",
-      "epss": 0.83586
+      "epss": 0.83139
     },
     {
       "title": "CVE-2026-105519: Microsoft Windows – Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
@@ -47,7 +47,7 @@
       "kev": true,
       "cve": "CVE-2026-105519",
       "vendor": "Microsoft",
-      "epss": 0.9918
+      "epss": 0.99906
     },
     {
       "title": "CVE-2026-145693: Microsoft Exchange Server – Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
@@ -63,7 +63,7 @@
       "kev": true,
       "cve": "CVE-2026-145693",
       "vendor": "Microsoft",
-      "epss": 0.30282
+      "epss": 0.37377
     },
     {
       "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) – Microsoft Azure API Management Incorrect Authorization Vulnerability",
@@ -95,7 +95,7 @@
       "kev": true,
       "cve": "CVE-2026-123890",
       "vendor": "Broadcom",
-      "epss": 0.13788
+      "epss": 0.74637
     },
     {
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -103,18 +103,6 @@
       "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
       "source": "The Hacker News",
       "published": "2026-12-23T15:43:25+00:00",
-      "category": "Schwachstellen",
-      "technologies": [],
-      "severity": "critical",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T09:34:17+00:00",
       "category": "Schwachstellen",
       "technologies": [],
       "severity": "critical",
@@ -159,6 +147,30 @@
       "technologies": [
         "Windows"
       ],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T16:49:38+00:00",
+      "category": "Angriffswege",
+      "technologies": [],
+      "severity": "high",
+      "kev": false,
+      "cve": null
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T15:32:34+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
       "severity": "high",
       "kev": false,
       "cve": null
@@ -222,7 +234,7 @@
       "severity": "high",
       "kev": false,
       "cve": "CVE-2026-114015",
-      "epss": 0.01132
+      "epss": 0.01527
     },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -401,18 +413,6 @@
       "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
       "source": "The Hacker News",
       "published": "2026-12-23T12:09:21+00:00",
-      "category": "Breaches",
-      "technologies": [],
-      "severity": "high",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T10:40:05+00:00",
       "category": "Breaches",
       "technologies": [],
       "severity": "high",
@@ -747,6 +747,18 @@
       "cve": null
     },
     {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T14:31:40+00:00",
+      "category": "Schwachstellen",
+      "technologies": [],
+      "severity": "low",
+      "kev": false,
+      "cve": null
+    },
+    {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -837,18 +849,6 @@
       "source": "BleepingComputer",
       "published": "2026-12-23T17:40:49+00:00",
       "category": "Breaches",
-      "technologies": [],
-      "severity": "low",
-      "kev": false,
-      "cve": null
-    },
-    {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "source": "BleepingComputer",
-      "published": "2026-12-23T08:30:49+00:00",
-      "category": "News",
       "technologies": [],
       "severity": "low",
       "kev": false,
