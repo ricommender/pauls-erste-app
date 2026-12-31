@@ -1,20 +1,52 @@
 {
-  "generated_at": "2026-12-30T14:56:10.424030+00:00",
-  "local_date": "30.12.2026",
+  "generated_at": "2026-12-31T15:08:56.504413+00:00",
+  "local_date": "31.12.2026",
   "mode": "rules",
   "lookback_days": 7,
-  "new_24h": 16,
-  "critical_24h": 2,
+  "new_24h": 13,
+  "critical_24h": 1,
   "kev_24h": 0,
-  "management": "In den vergangenen 24 Stunden wurden 16 neue Meldungen erfasst (2 kritisch eingestuft, 0 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
+  "management": "In den vergangenen 24 Stunden wurden 13 neue Meldungen erfasst (1 kritisch eingestuft, 0 neue CISA-KEV-Einträge). Die wichtigsten Risiken der letzten sieben Tage sind unten priorisiert. Ein tatsächlicher Einfluss auf die eigene Infrastruktur ist ohne Asset-Abgleich nicht belegt.",
   "technical": "Priorität haben nachweislich ausgenutzte Schwachstellen (CISA KEV), passende Hersteller/Produkte und frische Sicherheitsmeldungen. Betroffene Versionen, Exposure, Patch-Stand und Detection anhand von Primärquellen prüfen.",
   "actions": [
-    "Vertrags-/Lieferantenbezug, eigene Betroffenheit und mögliche Datenabflüsse prüfen; Identitäts- und Audit-Logs auswerten.",
+    "Betroffene Assets und Versionen zu CVE-2026-149566 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
     "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
-    "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
-    "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden."
+    "Vertrags-/Lieferantenbezug, eigene Betroffenheit und mögliche Datenabflüsse prüfen; Identitäts- und Audit-Logs auswerten.",
+    "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen."
   ],
   "highlights": [
+    {
+      "title": "CVE-2026-149566: Broadcom VMware vCenter – Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-30T12:00:00+00:00",
+      "severity": "critical",
+      "technologies": [
+        "VMware"
+      ],
+      "cve": "CVE-2026-149566",
+      "kev": true,
+      "epss": 0.02206,
+      "priority_score": 117,
+      "management": "Potenzielle Relevanz für VMware. Eigene Betroffenheit noch nicht geprüft. Laut CISA KEV als ausgenutzt geführt.",
+      "technical": "Betroffene Assets und Versionen zu CVE-2026-149566 inventarisieren, Hersteller-Advisory lesen und Patches/Mitigations priorisieren.",
+      "source": "CISA KEV"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "published": "2026-12-31T08:48:35+00:00",
+      "severity": "critical",
+      "technologies": [
+        "VMware"
+      ],
+      "cve": "CVE-2026-107101",
+      "kev": false,
+      "epss": 0.01346,
+      "priority_score": 91,
+      "management": "Potenzielle Relevanz für VMware. Eigene Betroffenheit noch nicht geprüft.",
+      "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
+      "source": "The Hacker News"
+    },
     {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
@@ -24,24 +56,24 @@
       "cve": "CVE-2020-15175",
       "kev": false,
       "epss": 0.69753,
-      "priority_score": 88,
+      "priority_score": 83,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Vertrags-/Lieferantenbezug, eigene Betroffenheit und mögliche Datenabflüsse prüfen; Identitäts- und Audit-Logs auswerten.",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "published": "2026-12-29T19:17:32+00:00",
-      "severity": "critical",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published": "2026-12-30T15:18:58+00:00",
+      "severity": "high",
       "technologies": [],
-      "cve": "CVE-2026-81735",
+      "cve": "CVE-2026-19490",
       "kev": false,
-      "epss": 0.00558,
-      "priority_score": 69,
+      "epss": 0.74238,
+      "priority_score": 70,
       "management": "Potenzielle Relevanz für Übergreifend. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
-      "source": "BleepingComputer"
+      "source": "The Hacker News"
     },
     {
       "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
@@ -54,7 +86,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 69,
+      "priority_score": 64,
       "management": "Potenzielle Relevanz für Microsoft 365. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Vertrags-/Lieferantenbezug, eigene Betroffenheit und mögliche Datenabflüsse prüfen; Identitäts- und Audit-Logs auswerten.",
       "source": "The Hacker News"
@@ -70,7 +102,7 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 53,
+      "priority_score": 48,
       "management": "Potenzielle Relevanz für Microsoft 365. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
       "source": "The Hacker News"
@@ -86,41 +118,9 @@
       "cve": null,
       "kev": false,
       "epss": null,
-      "priority_score": 51,
+      "priority_score": 46,
       "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
       "technical": "EDR- und E-Mail-Schutzstatus prüfen; veröffentlichte IOCs nur aus verifizierten Quellen für die Suche verwenden.",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "published": "2026-12-28T03:49:24+00:00",
-      "severity": "medium",
-      "technologies": [
-        "Microsoft 365"
-      ],
-      "cve": null,
-      "kev": false,
-      "epss": null,
-      "priority_score": 48,
-      "management": "Potenzielle Relevanz für Microsoft 365. Eigene Betroffenheit noch nicht geprüft.",
-      "technical": "Identitätskontrollen, MFA, Logging, Detection Rules und relevante Angriffsflächen auf mögliche Lücken prüfen.",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "published": "2026-12-24T06:32:03+00:00",
-      "severity": "high",
-      "technologies": [
-        "Windows"
-      ],
-      "cve": null,
-      "kev": false,
-      "epss": null,
-      "priority_score": 48,
-      "management": "Potenzielle Relevanz für Windows. Eigene Betroffenheit noch nicht geprüft.",
-      "technical": "Betroffene Versionen, Exponierung und Patch-Status prüfen; technische Maßnahmen anhand des Hersteller-Advisory validieren.",
       "source": "The Hacker News"
     }
   ],
